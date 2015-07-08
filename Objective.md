@@ -1,0 +1,1 @@
+The objective of this app is to target Sneaker Heads and allow them to have a fun platform to view and rate each others shoes.
