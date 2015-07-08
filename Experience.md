@@ -1,1 +1,1 @@
-The experience page.
+Users will be ready to open ShoeFreak when they are curious about what pair/type of shoes their friends are wearing for the day or if they are just wondering what shoe should be coming out later on this year. 
