@@ -1,1 +1,1 @@
-Shoe Freak targets all Sneaker Heads and gives them a platform to have fun, rate, and view trending shoes for the day or year. 
+Shoe Freak targets all Sneaker Heads and gives them a platform to have fun, rate, and view trending shoes for the day/month/year. 
